@@ -8,3 +8,4 @@ syntax: glob
 .nfs.*
 target
 Cargo.lock
+process-repo.log
